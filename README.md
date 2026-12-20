@@ -71,12 +71,12 @@ Tip: Use the "Skip entries already marked Valid" option during sweeps to avoid r
 
 ## Data downloads
 
-The finished Fürst (1867) and Gesenius (Tregelles, 1857) datasets, linked to Strong's numbers, are published with the full page scans in [RBT Hebrew Lexicons](https://github.com/matt1260/rbt-hebrew-lexicons/releases/latest), along with Gesenius–Buhl (1915) and BDB. They can also be browsed in the [RBT lexicon](https://read.realbible.tech/lexicon/).
+The finished Fürst (1867) and Gesenius (Tregelles, 1857) datasets, linked to Strong's numbers, are published with the full page scans in [RBT Hebrew Lexicons](https://github.com/matt1260/rbt-hebrew-lexicons/releases/latest), along with Gesenius–Buhl (1915) and BDB. They can also be browsed in the [RBT lexicon](https://read.realbible.tech/lexicon/hebrew/).
 
 ## License
 
 You are free to use, copy, change and share everything in this repository.
 
 - **Code**: [MIT](LICENSE).
-- **Extracted lexicon data** (the SQLite databases): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Reuse it for any purpose, including commercial use, if you credit "RealBible Translation (realbible.tech)".
+- **Extracted lexicon data** (the SQLite databases): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Reuse it for any purpose, including commercial use, if you credit "Real Bible Translation Project, realbible.tech".
 - **Page scans** in `public/`: they reproduce books from 1857 and 1867 that are in the public domain.
